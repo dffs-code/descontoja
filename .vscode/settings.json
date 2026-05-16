@@ -1,0 +1,8 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^cd /mnt/c/Users/formi/Desktop/descontoja && mkdir -p app/core app/db app/schemas app/collectors app/ranking app/ai app/publishers app/workers app/scheduler app/services app/api/routes$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}
